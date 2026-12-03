@@ -12,4 +12,4 @@ Busco una pasantía en ingeniería o industria, o en desarrollo de software.
 
 - [Resume (español)](https://valentinogambino.github.io/resume/)
 - [Resume (English)](https://valentinogambino.github.io/resume/en/)
-- [LinkedIn](https://www.linkedin.com/in/valentino-gambino-2224561ab/)
+- [LinkedIn](https://www.linkedin.com/in/valentino-gambino/)
